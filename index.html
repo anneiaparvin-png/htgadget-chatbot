@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTGadget - Best Tech & Gadgets in Bangladesh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Notice Bar -->
+  <div class="top-bar">
+    🔥 Welcome to HTGadget — Best Deals on Smartwatches, Earbuds & Tech Accessories in BD!
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="logo">HT<span>Gadget</span></div>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search gadgets (e.g. Earbuds, Smartwatch)..." />
+      <button>Search</button>
+    </div>
+    <nav>
+      <a href="#deals">Hot Deals</a>
+      <a href="#gadgets">All Gadgets</a>
+    </nav>
+  </header>
+
+  <!-- Ad Slot 1: Top Leaderboard Ad (Google AdSense / Adsterra কোড এখানে বসবে) -->
+  <div class="ad-container">
+    <div class="ad-box">
+      📢 Ad Space (728x90) — এখানে আপনার AdSense বা Ad Network কোড বসবে
+    </div>
+  </div>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Smart Gadgets, Best Prices in Bangladesh</h1>
+    <p>হাতের নাগালে সেরা গ্যাজেট কালেকশন। প্রোডাক্ট পছন্দ করুন এবং সরাসরি নিরাপদ লিংক থেকে অর্ডার করুন।</p>
+    <a href="#gadgets" class="btn-primary">Shop Now</a>
+  </section>
+
+  <!-- Category Pills -->
+  <div class="categories">
+    <span class="cat-pill active">All</span>
+    <span class="cat-pill">Smartwatches</span>
+    <span class="cat-pill">TWS Earbuds</span>
+    <span class="cat-pill">Power Banks</span>
+    <span class="cat-pill">Gaming Gear</span>
+  </div>
+
+  <!-- Product Grid -->
+  <section id="gadgets" class="products-section">
+    <h2>🔥 Trending Gadgets</h2>
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card" data-category="Smartwatches">
+        <span class="badge">-25%</span>
+        <img src="https://via.placeholder.com/260x180?text=Smart+Watch" alt="Smart Watch" />
+        <h3>Colmi P71 Smart Watch</h3>
+        <p class="price">৳ 1,450 <span class="old-price">৳ 1,950</span></p>
+        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card" data-category="TWS Earbuds">
+        <span class="badge">-30%</span>
+        <img src="https://via.placeholder.com/260x180?text=TWS+Earbuds" alt="Earbuds" />
+        <h3>QCY T13 ANC Earbuds</h3>
+        <p class="price">৳ 1,690 <span class="old-price">৳ 2,400</span></p>
+        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card" data-category="Power Banks">
+        <span class="badge">Hot</span>
+        <img src="https://via.placeholder.com/260x180?text=Power+Bank" alt="Power Bank" />
+        <h3>Baseus 20000mAh Power Bank</h3>
+        <p class="price">৳ 2,150 <span class="old-price">৳ 2,600</span></p>
+        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card" data-category="Gaming Gear">
+        <span class="badge">-15%</span>
+        <img src="https://via.placeholder.com/260x180?text=Gaming+Mouse" alt="Gaming Mouse" />
+        <h3>Fantech RGB Gaming Mouse</h3>
+        <p class="price">৳ 850 <span class="old-price">৳ 1,000</span></p>
+        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Ad Slot 2: Mid-Page Ad -->
+  <div class="ad-container">
+    <div class="ad-box">
+      📢 Sponsored Ad Space — ভিউ ও ক্লিক থেকে আয়ের জন্য Ad Code এখানে বসবে
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 HTGadget Bangladesh. All rights reserved.</p>
+  </footer>
+
+  <!-- AI Chatbot Floating Button -->
+  <button id="chat-toggle-btn" class="chat-toggle-btn" title="Ask HTGadget AI">
+    💬
+  </button>
+
+  <!-- AI Chatbot Window -->
+  <div id="chat-widget" class="chat-widget hidden">
+    <div class="chat-header">
+      <div>
+        <h4>HTGadget AI Assistant</h4>
+        <span class="status">● Online</span>
+      </div>
+      <button id="chat-close-btn" class="chat-close-btn">✕</button>
+    </div>
+
+    <div id="chat-messages" class="chat-messages">
+      <div class="message bot-message">
+        হ্যালো! 👋 আমি <b>HTGadget AI</b>। আপনার বাজেট বা পছন্দের গ্যাজেট বলুন, আমি সেরা প্রোডাক্ট খুঁজে দিচ্ছি!
+      </div>
+    </div>
+
+    <form id="chat-form" class="chat-input-area">
+      <input
+        type="text"
+        id="chat-input"
+        placeholder="যেমন: ১৫০০ টাকায় ভালো smartwatch..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
