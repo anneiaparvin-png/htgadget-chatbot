@@ -62,7 +62,8 @@
         <img src="https://via.placeholder.com/260x180?text=Smart+Watch" alt="Smart Watch" />
         <h3>Colmi P71 Smart Watch</h3>
         <p class="price">৳ 1,450 <span class="old-price">৳ 1,950</span></p>
-        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+        <!-- <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a> -->
+        <button class="buy-btn" onclick="openOrderModal('Colmi P71 Smart Watch', '1450')">Order Now</button>
       </div>
 
       <!-- Product 2 -->
@@ -71,7 +72,8 @@
         <img src="https://via.placeholder.com/260x180?text=TWS+Earbuds" alt="Earbuds" />
         <h3>QCY T13 ANC Earbuds</h3>
         <p class="price">৳ 1,690 <span class="old-price">৳ 2,400</span></p>
-        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+        <!-- <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a> -->
+        <button class="buy-btn" onclick="openOrderModal('QCY T13 ANC Earbuds', '1690')">Order Now</button>
       </div>
 
       <!-- Product 3 -->
@@ -80,7 +82,8 @@
         <img src="https://via.placeholder.com/260x180?text=Power+Bank" alt="Power Bank" />
         <h3>Baseus 20000mAh Power Bank</h3>
         <p class="price">৳ 2,150 <span class="old-price">৳ 2,600</span></p>
-        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+        <!-- <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a> -->
+        <button class="buy-btn" onclick="openOrderModal('Baseus 20000mAh Power Bank', '2150')">Order Now</button>
       </div>
 
       <!-- Product 4 -->
@@ -89,7 +92,8 @@
         <img src="https://via.placeholder.com/260x180?text=Gaming+Mouse" alt="Gaming Mouse" />
         <h3>Fantech RGB Gaming Mouse</h3>
         <p class="price">৳ 850 <span class="old-price">৳ 1,000</span></p>
-        <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a>
+        <!-- <a href="https://www.daraz.com.bd/" target="_blank" class="buy-btn">Buy on Daraz</a> -->
+        <button class="buy-btn" onclick="openOrderModal('Fantech RGB Gaming Mouse', '850')">Order Now</button>
       </div>
 
     </div>
@@ -138,6 +142,20 @@
       />
       <button type="submit">Send</button>
     </form>
+  </div>
+    <!-- Order Now Popup Form -->
+  <div id="order-modal" class="order-modal hidden">
+    <div class="order-modal-content">
+      <button id="order-close-btn" class="order-close-btn">✕</button>
+      <h3>🛒 অর্ডার কনফার্ম করুন</h3>
+      <p id="order-product-info" class="order-product-info"></p>
+      <form id="order-form">
+        <input type="text" id="cust-name" placeholder="আপনার সম্পূর্ণ নাম" required />
+        <input type="tel" id="cust-phone" placeholder="মোবাইল নম্বর (যেমন: 017...)" required />
+        <textarea id="cust-address" rows="3" placeholder="সম্পূর্ণ ডেলিভারি ঠিকানা (জেলা, থানা, বাসা)" required></textarea>
+        <button type="submit" class="confirm-order-btn">Confirm Order (Cash on Delivery)</button>
+      </form>
+    </div>
   </div>
 
   <script src="script.js"></script>
