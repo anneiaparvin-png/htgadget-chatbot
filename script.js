@@ -97,3 +97,46 @@ catPills.forEach((pill) => {
 // সার্চ বক্সে টাইপ করলে বা বাটনে ক্লিক করলে
 searchInput.addEventListener("input", filterProducts);
 searchBtn.addEventListener("click", filterProducts);
+// ৫. Order Now Modal ও WhatsApp অর্ডার সিস্টেম
+const WHATSAPP_NUMBER = "8801933994378"; // ⚠️ এখানে 88 সহ আপনার আসল WhatsApp নম্বর বসান
+
+const orderModal = document.getElementById("order-modal");
+const orderCloseBtn = document.getElementById("order-close-btn");
+const orderProductInfo = document.getElementById("order-product-info");
+const orderForm = document.getElementById("order-form");
+
+let selectedProduct = "";
+let selectedPrice = "";
+
+function openOrderModal(productName, price) {
+  selectedProduct = productName;
+  selectedPrice = price;
+  orderProductInfo.textContent = `প্রোডাক্ট: ${productName} — মূল্য: ৳ ${price}`;
+  orderModal.classList.remove("hidden");
+}
+
+orderCloseBtn.addEventListener("click", () => {
+  orderModal.classList.add("hidden");
+});
+
+orderForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const name = document.getElementById("cust-name").value.trim();
+  const phone = document.getElementById("cust-phone").value.trim();
+  const address = document.getElementById("cust-address").value.trim();
+
+  const message =
+    `🛒 *নতুন অর্ডার (HTGadget)*\n` +
+    `📦 প্রোডাক্ট: ${selectedProduct}\n` +
+    `💰 দাম: ৳ ${selectedPrice}\n` +
+    `👤 নাম: ${name}\n` +
+    `📞 ফোন: ${phone}\n` +
+    `📍 ঠিকানা: ${address}`;
+
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  window.open(whatsappUrl, "_blank");
+
+  orderForm.reset();
+  orderModal.classList.add("hidden");
+});
