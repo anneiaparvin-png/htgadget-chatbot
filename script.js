@@ -95,8 +95,8 @@ catPills.forEach((pill) => {
 });
 
 // সার্চ বক্সে টাইপ করলে বা বাটনে ক্লিক করলে
-searchInput.addEventListener("input", filterProducts);
-searchBtn.addEventListener("click", filterProducts);
+if (searchInput) searchInput.addEventListener("input", filterProducts);
+if (searchBtn) searchBtn.addEventListener("click", filterProducts);
 // ৫. Order Now Modal ও WhatsApp অর্ডার সিস্টেম
 const WHATSAPP_NUMBER = "8801933994378"; // ⚠️ এখানে 88 সহ আপনার আসল WhatsApp নম্বর বসান
 
